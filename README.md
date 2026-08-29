@@ -1,19 +1,21 @@
-# 📧 Mailer Build
+# Mailer Build
 
-An email template build — a responsive HTML email design.
+## Overview
 
-## 🧰 Tech Stack
+A responsive HTML email template build.
 
-`HTML5` `CSS3`
+## Technology Stack
 
-## 🚀 Getting Started
+HTML5, CSS3
+
+## Getting Started
 
 ```bash
 git clone https://github.com/Tech-Guru19/Mailer-build.git
 cd Mailer-build
-# open index.html in your browser (or npm install && npm run dev for React/Node projects)
+# Open index.html in your browser, or run npm install && npm run dev for React and Node projects
 ```
 
-## 👩‍💻 Author
+## Author
 
-**[Obiasogu Esther Chizaram](https://github.com/Tech-Guru19)**
+[Obiasogu Esther Chizaram](https://github.com/Tech-Guru19)
